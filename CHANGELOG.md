@@ -6,6 +6,16 @@
 The version number lives in one place (`modelfolio/version.py`) and is shared by the installer, About, share files (.mfolio)
 and the update check. The update notice shows the matching section below, in the app's display language.
 
+## 0.4.3 — 2026-11-29
+
+### 한국어
+- **[장면] + AI 먼 배경:** 탁자·소품·모델은 3D 렌더 그대로 두고, 그 뒤의 먼 방 풍경만 AI가 새로 그려 심도처럼 흐리게 합칩니다. 원근·바닥·그림자는 3D가 맞추고 분위기만 AI가 바꿔, 모델이 탁자 끝에 떠 보이는 일이 없습니다. 설명을 비우면 장면에 맞는 문장을 씁니다(AI 배경 팩 필요).
+- **AI 배경 칸:** 원근·조명이 정확해야 하면 [장면]을 추천한다는 안내를 넣었습니다.
+
+### English
+- **Scene + AI far background:** keeps the table, props and model as the 3D render and has AI repaint only the distant room behind them, blurred like depth of field. Perspective, floor and shadows come from 3D and only the mood changes, so the model no longer floats at a table edge. Leave the description empty to use a prompt matching the scene (needs the AI background pack).
+- **AI background section:** now suggests Scene when perspective and lighting must be exact.
+
 ## 0.4.2 — 2026-11-29
 
 ### 한국어
