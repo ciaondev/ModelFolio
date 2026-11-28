@@ -59,6 +59,34 @@ ModelFolio includes the open-source components below. Each remains under its own
 
 따로 내려받는 것(설치 파일에 들어 있지 않음, 사용자가 고를 때만 받음)
 - Poly Haven HDRI — CC0 — https://polyhaven.com
+- 렌더 배경 [장면] 추가 팩: Poly Haven 3D 모델·HDRI — 모두 CC0 1.0(퍼블릭 도메인) — https://polyhaven.com/license
+  (Poly Haven 자료를 바꾸지 않고 한 묶음으로 모아 ModelFolio 공개 저장소 릴리스 'scene-pack-1'에 올려 두고, 사용자가 고를 때만 받습니다.
+   설치 파일에는 들어 있지 않습니다. 흰 받침대·유리 진열장·키보드는 앱이 직접 만든 모양)
+  · Wooden Table 03 (3D 모델) — Gabriel Radić — https://polyhaven.com/a/WoodenTable_03
+  · Baseball 01 (3D 모델) — Rico Cilliers — https://polyhaven.com/a/baseball_01
+  · Bench Vice 01 (3D 모델) — Yann Kervran, Antanas Kep — https://polyhaven.com/a/bench_vice_01
+  · Croissant (3D 모델) — Greg Zaal, Dario Barresi — https://polyhaven.com/a/croissant
+  · Desk Lamp Arm 01 (3D 모델) — Yann Kervran, Kuutti Siitonen — https://polyhaven.com/a/desk_lamp_arm_01
+  · Hand Plane No4 (3D 모델) — Satyaki Mandal — https://polyhaven.com/a/hand_plane_no4
+  · Measuring Tape 01 (3D 모델) — Kuutti Siitonen — https://polyhaven.com/a/measuring_tape_01
+  · Modern Wooden Cabinet (3D 모델) — Patrik Pangerl — https://polyhaven.com/a/modern_wooden_cabinet
+  · Painted Wooden Nightstand (3D 모델) — Kirill Sannikov — https://polyhaven.com/a/painted_wooden_nightstand
+  · Painted Wooden Shelves (3D 모델) — Kirill Sannikov — https://polyhaven.com/a/painted_wooden_shelves
+  · Potted Plant 02 (3D 모델) — Rico Cilliers — https://polyhaven.com/a/potted_plant_02
+  · Potted Plant 04 (3D 모델) — James Ray Cock — https://polyhaven.com/a/potted_plant_04
+  · Round Wooden Table 02 (3D 모델) — Ulan Cabanilla — https://polyhaven.com/a/round_wooden_table_02
+  · Tea Set 01 (3D 모델) — James Ray Cock, Rico Cilliers, Jurita Burger — https://polyhaven.com/a/tea_set_01
+  · Vintage Oil Lamp (3D 모델) — Monsta3D — https://polyhaven.com/a/vintage_oil_lamp
+  · Wooden Display Shelves 01 (3D 모델) — James Ray Cock — https://polyhaven.com/a/wooden_display_shelves_01
+  · Wooden Table 02 (3D 모델) — Serhii Khromov — https://polyhaven.com/a/wooden_table_02
+  · Artist Workshop (HDRI) — Oliksiy Yakovlyev — https://polyhaven.com/a/artist_workshop
+  · Brown Photostudio 02 (HDRI) — Sergej Majboroda — https://polyhaven.com/a/brown_photostudio_02
+  · Cayley Interior (HDRI) — Greg Zaal — https://polyhaven.com/a/cayley_interior
+  · Empty Play Room (HDRI) — Greg Zaal, Jarod Guest — https://polyhaven.com/a/empty_play_room
+  · Hotel Room (HDRI) — Greg Zaal — https://polyhaven.com/a/hotel_room
+  · Lebombo (HDRI) — Greg Zaal — https://polyhaven.com/a/lebombo
+  · Photo Studio Loft Hall (HDRI) — Sergej Majboroda — https://polyhaven.com/a/photo_studio_loft_hall
+  · Wooden Lounge (HDRI) — Greg Zaal — https://polyhaven.com/a/wooden_lounge
 - AI 배경 추가 팩: Python 3.12(PSF), PyTorch(BSD 3-Clause), Hugging Face diffusers·transformers·accelerate
   (Apache 2.0), 그리고 아래 AI 모델 두 개(둘 다 CreativeML OpenRAIL++-M — 사용 제한 포함)
   · Stable Diffusion XL Inpainting 0.1 (diffusers/stable-diffusion-xl-1.0-inpainting-0.1)

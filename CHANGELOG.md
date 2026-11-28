@@ -6,6 +6,24 @@
 The version number lives in one place (`modelfolio/version.py`) and is shared by the installer, About, share files (.mfolio)
 and the update check. The update notice shows the matching section below, in the app's display language.
 
+## 0.4.2 — 2026-11-29
+
+### 한국어
+- **렌더 배경 [장면]:** 실제 3D 소품과 실내 조명(HDRI)으로 만든 장면에 작품을 실제 크기로 올려 함께 렌더합니다. 장면 8개(원목 책상·창가, 흰 스튜디오 받침대, 유리 진열장, 공방 작업대, 키보드 옆 책상, 카페 테이블, 아이 방 선반, 저녁 협탁). 소품·HDRI는 Poly Haven(CC0) 자료를 한 묶음으로 만든 '장면 팩'(약 71MB, ModelFolio 릴리스에서 받고 SHA-256 확인)으로 받습니다. 모델 자리(좌우·앞뒤)·방 방향·밝기를 조절하고, 카메라는 구도에서 정합니다. 그림자·반사·닿는 곳이 실제로 계산됩니다.
+- **고품질 렌더링 창:** 크기를 정사각·세로 4:5로 고르면 결과 그림이 세로로 넘쳐 아래 버튼 줄(표지로·저장·렌더링 등)을 덮던 것 — 그림은 남은 칸 안에 비율 그대로 맞추고, 버튼 줄은 창이 좁아도 늘 보이게(좁으면 두 줄로).
+- **렌더 배경의 하얀 얼룩:** 반사·반광 바닥에서 휘어 오르는 배경지까지 반짝여 앞쪽 주광이 모델 뒤 위쪽에 하얀 얼룩으로 비치던 것 — 광택은 평평한 바닥에만, 배경지는 휘어 오를수록 매끈하게 무광으로. 배경지도 모델에서 더 뒤로, 윤곽광은 더 높고 좁게.
+- **조명 자동 맞춤(스튜디오·어두운 연출, 기본 켬):** 작품 모양(키 큰 피규어·납작한 물건)과 카메라 높이에 맞춰 주광 방향·높이·크기를 정합니다. 노란 점·높이·크기를 손으로 바꾸면 자동이 꺼지고 그 자리를 그대로 씁니다('자동 맞춤' 버튼으로 다시 켜기).
+- **조명 미리보기:** 조명·배경·구도를 바꾸면 같은 렌더러로 작게(긴 변 480px) 빨리 그려 바로 보여 줍니다(그래픽카드에서 약 1초). '바꾸면 미리보기'로 끄고 켤 수 있습니다.
+- **AI 배경 합성:** 모델이 배경 위에 따로 노는 느낌을 줄였습니다. 빈 장면을 그린 뒤 모델을 얹고 모델 자리는 남긴 채 둘레만 다시 그려(깊이 그림에 모델 모양을 넣어) 표면이 모델 밑까지 이어지게 하고, 바닥 그림자는 조명 방향 대신 실제로 바닥에 닿는 면 기준(닿는 곳이 가장 진하게)으로 바꿨습니다. 마지막에 원래 렌더를 그대로 덮어 모델 모양·색은 바뀌지 않습니다.
+
+### English
+- **Render background "Scene":** places your model at real size in a scene built from real 3D props and indoor lighting (HDRI), rendered together. Eight scenes (wooden desk by a window, white studio pedestal, glass display case, workshop bench, desk by a keyboard, café table, kid's room shelf, nightstand at evening). Props and HDRIs come from Poly Haven (CC0) as one "scene pack" bundle (about 71MB, downloaded from the ModelFolio release and checked with SHA-256). Adjust the model position (left/right, front/back), room direction and brightness; the camera follows Framing. Shadows, reflections and contact are computed for real.
+- **High-quality render window:** choosing Square or Portrait 4:5 made the result overflow downward and cover the button bar (Cover, Save, Render…). The image now fits the remaining area with its aspect kept, and the button bar always stays visible (wraps to two lines in narrow windows).
+- **White blotch on render backgrounds:** with a reflective or semi-gloss floor, the curved backdrop was glossy too and mirrored the front key light as a white blotch above and behind the model. Now only the flat floor is glossy and the backdrop turns smoothly matte as it curves up; the backdrop also sits further back and the rim light is higher and narrower.
+- **Auto-fit lighting (Studio and Dark, on by default):** places the key light's direction, height and size to suit the model's shape (tall figure or flat object) and the camera height. Moving the yellow dot, height or size by hand turns it off and keeps your position (turn it back on with "Auto fit").
+- **Lighting preview:** changing lighting, background or framing shows a small quick render (480px long side) from the same renderer right away (about 1 second on a graphics card). Toggle with "Preview on change".
+- **AI background compositing:** models no longer look pasted on. After painting the empty scene, the model is placed and only a band around it is repainted (with the model's shape in the depth map), so the surface continues under the model; the floor shadow now follows where the model actually touches the floor (darkest at the contact) instead of the studio light direction. The original render is laid on top at the end, so the model's shape and colors are unchanged.
+
 ## 0.4.0 — 2026-10-24
 
 ### 한국어
