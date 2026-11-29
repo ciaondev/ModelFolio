@@ -6,6 +6,16 @@
 The version number lives in one place (`modelfolio/version.py`) and is shared by the installer, About, share files (.mfolio)
 and the update check. The update notice shows the matching section below, in the app's display language.
 
+## 0.4.6 — 2026-11-29
+
+### 한국어
+- **피규어 샷(렌더 창 맨 위 원클릭):** 렌즈 85mm·심도 0.5·입체감 조명·반광 바닥·카메라 높이 12°·거리 ×1.6을 한 번에 맞춥니다. 누르면 배경 칸으로 안내해 배경만 고르면 됩니다.
+- **조명 프리셋 [부드럽게]/[입체감](스튜디오):** 부드럽게 = 앞에서 고르게(자동 맞춤), 입체감 = 옆에서 낮게 비추는 작은 주광 + 약한 보조광 + 센 윤곽광으로 한쪽에 그늘이 져 둥근 몸이 살고 바닥 그림자가 뻗습니다.
+
+### English
+- **Figure shot (one click at the top of the render window):** sets an 85mm lens, depth of field 0.5, form lighting, a semi-gloss floor, 12° camera height and ×1.6 distance at once, then points you to the background section so you only pick a background.
+- **Lighting presets Soft / Form (studio):** Soft = even light from the front (auto fit); Form = a small, low key light from the side with weak fill and strong rim light, so one side falls into shade, round shapes stand out and the floor shadow stretches.
+
 ## 0.4.5 — 2026-11-29
 
 ### 한국어
