@@ -6,6 +6,20 @@
 The version number lives in one place (`modelfolio/version.py`) and is shared by the installer, About, share files (.mfolio)
 and the update check. The update notice shows the matching section below, in the app's display language.
 
+## 0.4.4 — 2026-11-29
+
+### 한국어
+- **렌더 배경 [AI 배경지]:** AI가 그린 그림(파스텔 보케·그라데이션·열기구 무늬·흐린 방·모험 지도 등)을 스튜디오 배경지에 붙여 렌더합니다. 원근·심도·그림자는 렌더러가 계산해 단색처럼 안정적이고, 무늬·색은 작품에 맞게 고를 수 있습니다. 문장 입력·추천 칩 5개·후보 1~4장, 만든 그림은 라이브러리에 남아 다시 쓰고(지우기 가능), 좌우·위아래·확대·흐림을 조절합니다(AI 배경 팩 필요, 고른 그림은 조명 미리보기에도 바로 보임).
+- **[장면] 소품 무늬 바로잡기:** 소품 텍스처가 위아래로 뒤집혀 붙어 탁자·선반 무늬가 엉뚱한 조각과 섞여 '뜯긴' 것처럼 보이던 것을 고쳤습니다. 너무 매끈한 상판이 창·화분을 거울처럼 비추던 것도 줄였습니다.
+- **[장면] 기본값:** 장면을 고르면 렌즈 50mm, 심도 0.3 이상으로 맞춥니다(사진처럼 모델이 크게, 뒤는 흐리게).
+- **AI 먼 배경 후광:** 먼 배경을 흐릴 때 모델 가장자리 색이 번져 생기던 하얀 후광을 없앴습니다.
+
+### English
+- **Render background "AI backdrop":** puts an AI-painted picture (pastel bokeh, gradient, hot-air balloons, blurred room, adventure map…) on the studio backdrop and renders it. Perspective, depth of field and shadows are computed by the renderer, so it's as stable as a plain color while the pattern and colors can match the piece. Prompt box, 5 suggestion chips, 1–4 candidates; pictures stay in the library for reuse (deletable), with left/right, up/down, zoom and blur controls (needs the AI background pack; the chosen picture also shows in the lighting preview).
+- **Scene prop textures fixed:** prop textures were applied upside down, mixing wood grain from other parts so tables and shelves looked torn. Overly glossy tabletops no longer mirror windows and plants.
+- **Scene defaults:** choosing a scene now sets a 50mm lens and depth of field of at least 0.3 (larger model, blurred background, like a photo).
+- **AI far background halo:** removed the white halo around models caused by edge colors bleeding when the far background is blurred.
+
 ## 0.4.3 — 2026-11-29
 
 ### 한국어
