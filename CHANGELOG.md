@@ -6,6 +6,20 @@
 The version number lives in one place (`modelfolio/version.py`) and is shared by the installer, About, share files (.mfolio)
 and the update check. The update notice shows the matching section below, in the app's display language.
 
+## 0.4.5 — 2026-11-29
+
+### 한국어
+- **반사 HDRI(스튜디오 조명, 기본 켬):** 단색 주변광 대신 스튜디오 사진 조명(HDRI)을 배경색으로 물들여 씁니다. 금속·광택 파츠(금 테두리 등)에 조명판 무늬가 비쳐 훨씬 입체적이고, 파스텔 배경색은 그대로 유지됩니다. 조명 칸에서 켜기·세기를 조절합니다.
+- **부드럽게(Auto Smooth) 기본 켬:** 각진 면 그대로인 모델(STL 등)도 매끈하게 그리고, 35°가 넘는 모서리는 그대로 둡니다. 이미 매끈한 모델은 바뀌지 않습니다.
+- **재질 '피규어 PVC'·'도색 레진(코팅)':** 피규어 느낌의 반들한 코팅. 파츠 탭 재질에서 고른 뒤 '모든 파츠에'로 한 번에 바꿀 수 있습니다.
+- **'최고' 품질:** 픽셀 필터를 가우스로 바꿔 가장자리를 더 부드럽게(다른 품질은 속도를 위해 그대로).
+
+### English
+- **Reflection HDRI (studio lighting, on by default):** a studio photo lighting HDRI, tinted to the background color, replaces the flat ambient light. Metal and glossy parts (like gold trims) reflect softbox patterns and look much more three-dimensional, while pastel backgrounds keep their color. Toggle and set the strength in the lighting section.
+- **Auto Smooth on by default:** faceted models (e.g. STL) render smooth while edges sharper than 35° stay crisp. Already-smooth models are unchanged.
+- **Materials "Figure PVC" and "Painted resin (coated)":** a glossy figure-like coat. Pick it in the Parts tab and use "All parts" to apply it at once.
+- **"Max" quality:** uses a Gaussian pixel filter for smoother edges (other qualities keep the faster filter).
+
 ## 0.4.4 — 2026-11-29
 
 ### 한국어
